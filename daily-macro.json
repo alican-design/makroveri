@@ -25,34 +25,6 @@
         "tanim": "Merkez Bankası'nın bankalara koyduğu kredi sınırlarının gevşeme oranını ve piyasaya pompalanan taze borç parayı gösterir.",
         "nedenOlur": "Bu hız yukarı döndüğünde insanlar ucuz parayla mala koşar, fiyatlar fırlar ve seçim ekonomisinin marşı resmen başlamış olur.",
         "suAnNeYasiyoruz": "📍 ŞU ANKİ DURUM: Baskılama Devam Ediyor. BDDK ve TCMB kredi büyümesini aylık %2 ile sınırlıyor. Musluklar tamamen kapalı, halk paraya ulaşamıyor."
-      },
-      {
-        "baslik": "2. TCMB Net Rezervleri (Swap Hariç)",
-        "halkDili": "Merkez Bankası'nın kasasında emanet olmayan saf kendi parası ne kadar?",
-        "tanim": "Bankalardan ödünç alınan paralar (swap) düşüldükten sonra Merkez Bankası'nın elinde kalan net döviz rezervidir.",
-        "nedenOlur": "Rakam eksideyse veya hızla eriyorsa döviz barajı baskılanıyor demektir; seçime kadar doların ne kadar süre sabit tutulabileceğini bu kasa söyler.",
-        "suAnNeYasiyoruz": "📍 ŞU ANKİ DURUM: Toparlanma Fazı. Swap hariç net rezervler rasyonel sıkılaşma ve yabancı girişiyle +12 Milyar Dolar bölgesine tırmandı."
-      },
-      {
-        "baslik": "3. Türkiye 5 Yıllık CDS Primi",
-        "halkDili": "Yabancının gözünde Türkiye'ye borç vermenin kasko/sigorta bedeli.",
-        "tanim": "Türkiye'nin temerrüt riskine karşı küresel piyasalarda kesilen sigorta poliçesi bedelidir.",
-        "nedenOlur": "CDS düştükçe yabancı fonlar ülkeye akar ve borsa coşar; yükseldiğinde ise sermaye kaçar, kur tetiklenir.",
-        "suAnNeYasiyoruz": "📍 ŞU ANKİ DURUM: Tarihsel Dipte. CDS primi rasyonel kadroların güvencesiyle 245 baz puana kadar geriledi."
-      },
-      {
-        "baslik": "4. BIST 100 Günlük İşlem Hacmi",
-        "halkDili": "Borsadaki yükseliş gerçek mi yoksa suni spekülasyon mu?",
-        "tanim": "Borsa İstanbul'da bir gün içerisinde el değiştiren tüm pay senetlerinin toplam profesyonel değeridir.",
-        "nedenOlur": "Hacimli yükselişler içeriye gerçek büyük kurumsal fonların girdiğini kanıtlar; hacimsizler ise küçük bir rüzgarda çökecek olan tuzaklardır.",
-        "suAnNeYasiyoruz": "📍 ŞU ANKİ DURUM: Yatay Konsolidasyon. Günlük hacim 85-100 Milyar TL arasında sıkıştı."
-      },
-      {
-        "baslik": "5. Gecelik Repo Faizleri (ON Raporu)",
-        "halkDili": "Piyasada para kıtlığı mı var yoksa TL yerlerde mi sürünüyor?",
-        "tanim": "Bankaların gün sonunda ellerinde kalan nakit fazlasını Merkez Bankası'na yatırırken uyguladıkları faiz oranıdır.",
-        "nedenOlur": "Repo faizi resmi faizin altına iniyorsa piyasada devasa bir TL bolluğu vardır. Para çoksa harcanır, harcandıkça yeni enflasyon yaratır.",
-        "suAnNeYasiyoruz": "📍 ŞU ANKİ DURUM: Sıkı Likidite Kontrolü. Gecelik repo faizleri %46.5 ile politika faizinin hafif üzerinde seyrediyor."
       }
     ],
     "yolHaritasiAdimlari": [
@@ -61,12 +33,6 @@
         "baslik": "Pusu ve Nakit Biriktirme",
         "zamanlama": "Şu An (Kemer Sıkma Dönemi)",
         "aksiyon": "Borsa ve riskli varlıklara tüm paranı gömme. Paranın %30'unu yüksek faizde (%45+) nakit kurşun olarak biriktir."
-      },
-      {
-        "sira": "2",
-        "baslik": "Büyük Varlık Değişimi",
-        "zamanlama": "Erken Seçim Kararı Alındığı Gün",
-        "aksiyon": "Kredi muslukları açıldığı an sabit faizli borçlanma imkanlarını sonuna kadar zorla. Parayı perakende ve holding hisselerine göm."
       }
     ],
     "gecmisDöngüDetay": "2018 ve 2023 seçim öncesi dönemlerinde ucuz kredileri çekip gayrimenkul ve hisseye gömenler kazandı.",
@@ -74,40 +40,47 @@
     "eurobondSpreadAnalizi": "Türkiye Eurobond Verim Makası (Spread): ABD Hazine tahvilleri ile Türkiye Eurobond'ları arasındaki getiri farkı 220 baz puana daraldı."
   },
   "ozetVerisi": {
-    "anaFikir": "8 Temmuz 2026 itibarıyla Türkiye sıkı para politikasından seçim ekonomisine geçişin eşiğinde patinaj çekiyor.",
-    "stratejiAciklamasi": "Baş Ekonomist Portföy Stratejisi: Bankalardan düşük faizli borçlanma paketleri veya taksit gevşetmeleri geldiği gün nakit TL'den hızla çıkıp gıda perakendesi ve altın limanlarına kayış hızlandırılmalıdır.",
-    "riskFaktoruAciklamasi": "Rasyonel politikadan erken kopuşun yaratacağı en büyük tehlike ani kur atağı ve yapışkan enflasyondur.",
-    "goldmanSachsAnaliz": "Goldman Sachs Temmuz 2026 Makro Görünüm Raporu: Jan Hatzius liderliğindeki GS ekonomistleri, küresel büyüme tahminini %2.9 olarak güncelledi.",
+    "anaFikir": "8 Temmuz 2026 itibarıyla küresel piyasalar yarı iletken talebindeki yapısal genişleme ve Fed faiz indirim döngüsünün makro etkilerini fiyatlıyor.",
+    "stratejiAciklamasi": "Baş Ekonomist Portföy Stratejisi: Küresel tahvillerdeki (TLT) arz baskısı hafifleyene kadar nakit akışı güçlü kurumsal teknoloji tekellerinde (SAP, ASML, Nvidia) ve defansif rotasyon amaçlı fiziki altın varlıklarında (GLD) kalmak portföy oynaklığını optimize edecektir.",
+    "riskFaktoruAciklamasi": "Avrupa genelinde enerji tedarik zincirindeki yapışkan maliyetler ve borç freni (Schuldenbremse) kısıtlamaları, sanayi büyümesinde kalıcı bir tavan riski oluşturmaktadır.",
+    "goldmanSachsAnaliz": "Goldman Sachs Temmuz 2026 Raporu: Jan Hatzius liderliğindeki ekip, küresel büyüme görünümünü %2.9 seviyesinde istikrarlı buluyor. ABD resesyon olasılığı %10'un altında kalmaya devam ederken, yarı iletken sermaye harcamalarındaki ivmenin Q3 döneminde endeksleri destekleyeceği öngörülüyor.",
     "ekonomistMakaleleri": [
       {
         "yazar": "Jan Hatzius (Goldman Sachs)",
-        "baslik": "ABD İstisnai Büyümesi ve Vergi Teşvikleri",
-        "ozet": "ABD iç pazarı tüketici harcamalarında gücünü koruyor. Fed indirimleri küresel hisseyi besleyecek."
+        "baslik": "ABD Tüketici Direnci ve Yeni Faiz Patikası",
+        "ozet": "ABD iç talebi istihdam piyasasındaki dengelenmeyle gücünü koruyor. Fed'in kademeli indirim adımları küresel hisse senedi çarpanlarında genişleme alanı yaratacaktır."
       },
       {
         "yazar": "Daron Acemoğlu",
-        "baslik": "Yapay Zeka Otomasyonu Yanılsaması",
-        "ozet": "Yapay zeka yatırımları şirket değerlemelerini şişiriyor fakat makro üretkenlik verilerine yansıması beklenenden çok daha yavaş kalabilir."
+        "baslik": "Yapay Zeka Otomasyonu ve Üretkenlik Paradoksu",
+        "ozet": "Yatırımların kurumsal değerlemeler üzerinde yarattığı parabolik köpük, makroekonomik toplam üretkenlik verilerine beklenenden çok daha yavaş ve sınırlı yansıyabilir."
       }
     ]
   },
   "almanyaVerisi": {
-    "entellektüelAlmanyaNotu": "🏛️ ENTELEKTÜEL ARKA PLAN: Almanya, Immanuel Kant'ın saf aklı örgütlediği, Hegel'in diyalektik tarih felsefesini kurduğu 'Dichter und Denker' ülkesidir. Alman ekonomik modeli (Soziale Marktwirtschaft), Walter Eucken'in Freiburg Okulu'nda geliştirdiği Ordoliberalizm teorisine dayanır. Devlet piyasa kurallarını çok sıkı çizer ama fiyatlara müdahale etmez. Bugün Alman bütçesindeki katı anayasal borç freni (Schuldenbremse) psikolojisinin arkasında, Weimar Cumhuriyeti'nin (1923) yarattığı hiperenflasyon travması yatmaktadır.",
-    "entellektüelBerlinNotu": "🏰 BERLİN ANTROPOLOJİSİ: Berlin, bir şehirden ziyade 20. yüzyılın ideolojik bir laboratuvarıdır. Aydınlanma Dönemi'nde Büyük Friedrich'in hoşgörü başkenti olan kent, Karl Friedrich Schinkel'in neoklasik mimarisiyle taçlanmıştır. David Bowie'nin 'Dünyanın en büyük kültürel aşırı-istasyonudur' dediği Berlin, 1961-1989 arasında Soğuk Savaş'ın fiziksel sınır çizgisi (Mauer) olmuştur. Bugün kentin sosyo-ekonomik yapısını tanımlayan 'Arm, aber sexy' mottosu, kentin bohem çekim merkezi olmasından kaynaklanır.",
+    "entellektüelAlmanyaNotu": "🏛️ ENTELEKTÜEL ARKA PLAN: Almanya, Immanuel Kant'ın rasyonaliteyi sistemleştirdiği, Hegel'in tarihsel diyalektiği kurduğu derin bir felsefi mirasa sahiptir. Ülkenin ekonomik modeli (Soziale Marktwirtschaft), Walter Eucken ve Freiburg Okulu'nun ordoliberal teorisinden beslenir. Bu ekol, devletin piyasa kurallarını ve kartelleşme karşıtı çerçeveyi anayasal katılıkta çizmesini ancak fiyat mekanizmasına asla müdahale etmemesini savunur. Bugün Alman bütçe disiplininin temel taşı olan katı borç freni (Schuldenbremse) psikolojisinin kökeninde, 1923 Weimar Cumhuriyeti döneminde yaşanan yıkıcı hiperenflasyon travması ve bunun toplumsal hafızada bıraktığı derin izler yatmaktadır.",
+    "entellektüelBerlinNotu": "🏰 BERLİN ANTROPOLOJİSİ: Berlin, klasik bir idari merkez olmanın ötesinde, 20. yüzyılın büyük ideolojik kırılmalarına ev sahipliği yapmış jeopolitik bir laboratuvardır. Büyük Friedrich döneminde 'Herkes kendi tarzında cennete gitsin' anlayışıyla entelektüel bir hoşgörü merkezi olan kent, Karl Friedrich Schinkel'in neoklasik mimari estetiğiyle şekillenmiştir. David Bowie tarafından 'Dünyanın en büyük kültürel aşırı-istasyonu' olarak tanımlanan Berlin, Soğuk Savaş yıllarında bölünmüşlüğün fiziksel sembolü (Mauer) olmuştur. Günümüzde kenti tanımlayan 'Arm, aber sexy' (Fakir ama seksi) mottosu, endüstriyel yoğunluğun düşük olmasına rağmen kentin küresel bir startup, bohem sanat ve teknolojik inovasyon merkezi olma karakterini yansıtır.",
     "almanyaHaberleri": [
       {
         "kategori": "EKONOMİ",
-        "baslik": "DAX Endeksi Temmuz Ayına Sanayi Siparişleri İvmesiyle Girdi",
-        "ozet": "Alman Federal İstatistik Ofisi (Destatis), otomotiv ve makine otomasyon siparişlerinin Euro bazlı %3.2 arttığını, DAX endeksinin rekor tazelediğini duyurdu.",
+        "baslik": "Destatis: Alman Sanayi Siparişlerinde Yapısal Toparlanma Sinyalleri",
+        "ozet": "Federal İstatistik Ofisi (Destatis), makine otomasyonu ve otomotiv yan sanayi segmentindeki dış talebin etkisiyle siparişlerin Euro bazında %3.2 arttığını, DAX endeksinin bu ivmeyle dengelendiğini duyurdu.",
         "tarih": "08.07.2026",
-        "kaynakURL: "https://www.destatis.de"
+        "kaynakURL": "https://www.destatis.de"
       },
       {
         "kategori": "SİYASET",
-        "baslik": "Koalisyon Hükümetinden Yeşil Enerji Teşvik Paketine Onay",
-        "ozet": "Berlin meclisi, yerel sanayinin yeşil hidrojen dönüşümünü sübvanse etmek amacıyla 12 Milyar Euro'luk ek mali fon bütçesini onayladı.",
-        "tarih": "07.07.2026",
+        "baslik": "Federal Meclis Yeşil Dönüşüm Teşvik Paketini Onayladı",
+        "ozet": "Berlin'deki bütçe komisyonu, yerel ağır sanayi tesislerinin yeşil hidrojen altyapısına geçişini desteklemek amacıyla 12 Milyar Euro hacminde bir ek mali sübvansiyon paketine onay verdi.",
+        "tarih": "08.07.2026",
         "kaynakURL": "https://www.bundesregierung.de"
+      },
+      {
+        "kategori": "EKONOMİ",
+        "baslik": "Bundesbank Raporu: Çekirdek Enflasyonda Ordoliberal Dengelenme",
+        "ozet": "Almanya Merkez Bankası (Bundesbank), sıkı para politikası ve mali disiplin önlemleri sayesinde çekirdek enflasyonun %2.1 seviyesine gerileyerek hedeflenen istikrar bandına yaklaştığını açıkladı.",
+        "tarih": "07.07.2026",
+        "kaynakURL": "https://www.bundesbank.de"
       }
     ]
   }
