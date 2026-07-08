@@ -1,0 +1,2 @@
+# makroveri
+uygulama veri merkezi
